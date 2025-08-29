@@ -1,0 +1,7 @@
+app:
+  name: "Eduri Krishna Swapanthi"
+  regNo: "22BCE8495"
+  email: "swapanthi.22bce8495@vitapsrudent.ac.in"
+
+endpoint:
+  register: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
